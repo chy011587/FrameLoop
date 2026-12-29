@@ -1,0 +1,17 @@
+FrameLoop — independent macOS adaptation
+Distributed under the Microsoft Public License (Ms-PL). See LICENSE.txt.
+
+Upstream project: ScreenToGif
+Copyright © N-Tech + Nicke Manarin 2026
+https://github.com/NickeManarin/ScreenToGif
+Revision: 03d1829a59d0e90cb5a2c41f7659d70ffd2a5ea4
+
+Sources/Media.swift adapts the following work by ScreenToGif contributors:
+- ScreenToGif/Model/FrameInfo.cs — frame path and display duration
+- ScreenToGif/Util/Other.cs — Yoyo (append the reversed sequence)
+- ScreenToGif/Windows/Editor.xaml.cs — ReduceFrameCount, keeping one frame
+  in each pair and adding the removed frame's duration to the previous one
+
+The macOS UI, capture backend and export pipeline use SwiftUI, AppKit,
+ScreenCaptureKit and ImageIO. FrameLoop is not affiliated with or endorsed
+by the ScreenToGif project. No rights to upstream trademarks are granted.

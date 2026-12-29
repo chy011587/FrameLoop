@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.frameloop.mac</string>
+<key>CFBundleIconFile</key><string>Loop.icns</string>
+<key>CFBundleName</key><string>FrameLoop</string>
+<key>CFBundleExecutable</key><string>FrameLoop</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>0.1.1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleLocalizations</key><array><string>zh_CN</string></array>
+<key>NSScreenCaptureUsageDescription</key><string>仅在你开始录制后采集所选屏幕内容，用于在本机编辑和导出 GIF。</string>
+</dict></plist>
